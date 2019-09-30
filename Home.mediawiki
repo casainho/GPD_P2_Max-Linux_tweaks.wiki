@@ -19,3 +19,12 @@ Configure Crontab to call ''ec_control.pl'' every 10 seconds
 * Check crontab to see if the previous lines were saved
  sudo crontab -l
 
+== Editing temperature values ==
+
+You can edit at top of ''ec_control.pl'' script file.
+
+== How it works ==
+
+There is a Embedded Controller (EC) on the GPD P2 Max just like many other computers and the EC controls various things like the fan. It is possible to read from EC the temperature of the board as also control the amount of rotation of the fan. The ''ec_control.pl'' script file reads the temperature and then define the fan speed based on a predefined values.
+
+The ''ec_control.pl''script is heavily based on this script (many thanks to this!!): https://github.com/RayfenWindspear/perl-acpi-fanspeed/blob/master/fanspeed/acer_ec.pl
