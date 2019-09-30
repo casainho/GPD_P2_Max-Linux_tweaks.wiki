@@ -1,3 +1,5 @@
+__TOC__
+
 = Fan control =
 
 '''NOTE:''' This was tested on GPD P2 Max on Linux Ubuntu 19.04, running BIOS v0.24 and with fan profile setup on BIOS as silent (other BIOS version and fan profile on BIOS will probably make this not working).
@@ -5,6 +7,9 @@
 Copy the script file ''[https://github.com/casainho/GPD_P2_Max-Linux_tweaks ec_control.pl]'' to root and make it executable
  sudo cp ec_control.pl /
  sudo chmod a+x ec_control.pl
+
+Run the script to see it working (the fan should start running slower)
+ sudo cp ec_control.pl gpd_p2_max
 
 Configure Crontab to call ''ec_control.pl'' every 10 seconds
 * Edit crontab config file
@@ -18,6 +23,11 @@ Configure Crontab to call ''ec_control.pl'' every 10 seconds
  * * * * * ( sleep 50 ; /ec_control.pl gpd_p2_max )
 * Check crontab to see if the previous lines were saved
  sudo crontab -l
+
+== Check the temperature ==
+
+Install ''psensor'' and you will have a widjet on Linux Ubuntu top bar that show the various temperatures as also can plot a graph
+ sudo apt-get install psensor
 
 == Editing temperature values ==
 
