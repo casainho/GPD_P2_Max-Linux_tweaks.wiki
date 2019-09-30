@@ -1,0 +1,21 @@
+= Fan control =
+
+'''NOTE:''' This was tested on GPD P2 Max on Linux Ubuntu 19.04, running BIOS v0.24 and with fan profile setup on BIOS as silent (other BIOS version and fan profile on BIOS will probably make this not working).
+
+Copy the script file ''ec_control.pl'' to root and make it executable
+ sudo cp ec_control.pl /
+ sudo chmod a+x ec_control.pl
+
+Configure Crontab to call ''ec_control.pl'' every 10 seconds
+* Edit crontab config file
+ sudo EDITOR=gedit crontab -e
+* Write at the end of the config file:<br>
+ * * * * * ( /ec_control.pl gpd_p2_max )
+ * * * * * ( sleep 10 ; /ec_control.pl gpd_p2_max )
+ * * * * * ( sleep 20 ; /ec_control.pl gpd_p2_max )
+ * * * * * ( sleep 30 ; /ec_control.pl gpd_p2_max )
+ * * * * * ( sleep 40 ; /ec_control.pl gpd_p2_max )
+ * * * * * ( sleep 50 ; /ec_control.pl gpd_p2_max )
+* Check crontab to see if the previous lines were saved
+ sudo crontab -l
+
