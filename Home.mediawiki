@@ -46,7 +46,18 @@ Install ''tlp''
 
 Now use tlpui to configure the power management settings.
 
+= Left Super key as Alt key  =
+
+Install 
+ sudo apt-get install gnome-tweaks
+
+Run ''gnome-tweaks'', on ''Keyboard and Mouse'', click on Additional Layout Options:
+* Alt/Win key behavior: Left Alt is swapped with Left Win
+* Caps lock behavior: Makes caps lock as an additional Super (this way you can use Caps lock as a Super key)
+
 = Optimize screen size =
+
+Install
 
  sudo apt-get install gnome-tweaks
  sudo apt-get install gnome-shell-extension-autohidetopbar
