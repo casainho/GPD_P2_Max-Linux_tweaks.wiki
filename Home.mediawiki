@@ -2,7 +2,7 @@
 
 '''NOTE:''' This was tested on GPD P2 Max on Linux Ubuntu 19.04, running BIOS v0.24 and with fan profile setup on BIOS as silent (other BIOS version and fan profile on BIOS will probably make this not working).
 
-Copy the script file ''ec_control.pl'' to root and make it executable
+Copy the script file ''[https://github.com/casainho/GPD_P2_Max-Linux_tweaks ec_control.pl]'' to root and make it executable
  sudo cp ec_control.pl /
  sudo chmod a+x ec_control.pl
 
