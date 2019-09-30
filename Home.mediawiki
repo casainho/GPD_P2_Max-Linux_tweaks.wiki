@@ -63,4 +63,6 @@ Install
  sudo apt-get install gnome-shell-extension-autohidetopbar
  sudo apt-get install gnome-shell-extension-pixelsaver
 
-Reboot and then run ''gnome-tweaks'' and enable ''auto hide top bar'' that will make the top bar auto hide. Also enable ''pixel saver'' and windows top bar will disappear but the control buttons will be available on the Ubuntu top bar. 
+Reboot and then run ''gnome-tweaks'' and enable ''auto hide top bar'' that will make the top bar auto hide. Also enable ''pixel saver'' and windows top bar will disappear but the control buttons will be available on the Ubuntu top bar.
+
+On Ubuntu settings, set the Auto-hide the dock.
