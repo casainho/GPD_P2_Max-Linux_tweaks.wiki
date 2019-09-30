@@ -6,7 +6,7 @@ __TOC__
 
 Copy the script file ''[https://github.com/casainho/GPD_P2_Max-Linux_tweaks ec_control.pl]'' to root and make it executable
  sudo cp ec_control.pl /
- sudo chmod a+x ec_control.pl
+ sudo chmod a+x /ec_control.pl
 
 Run the script to see it working (the fan should start running slower)
  sudo cp ec_control.pl gpd_p2_max
