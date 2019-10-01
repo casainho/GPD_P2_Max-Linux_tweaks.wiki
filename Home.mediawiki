@@ -16,17 +16,16 @@ Create the a fan service
  sudo gedit /etc/systemd/system/fand.service
 
 Copy the following to ''fand.service'' file
-
  [Unit]
  Description=fand
- 
+
  [Service]
  Type=oneshot
  ExecStart=/ec_control.pl gpd_p2_max
- 
+
  [Install]
  WantedBy=multi-user.target
- 
+
 Create a timer to call fand service every 10 seconds
 
  sudo gedit /etc/systemd/system/fand.timer
