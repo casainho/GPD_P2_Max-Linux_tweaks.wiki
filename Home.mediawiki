@@ -43,11 +43,6 @@ Copy the following to ''fand.timer'' file
 Enable + Start the Timer
  sudo systemctl enable --now fand.timer
 
-== Check the temperature ==
-
-Install ''psensor'' and you will have a widjet on Linux Ubuntu top bar that show the various temperatures as also can plot a graph
- sudo apt-get install psensor
-
 == Editing temperature values ==
 
 You can edit at top of ''ec_control.pl'' script file.
@@ -65,6 +60,19 @@ Install ''tlp''
 
 Now use tlpui to configure the power management settings.
 
+= Check and choose processor speed =
+
+Install [https://extensions.gnome.org/extension/945/cpu-power-manager/ CPU Power Manager] and see the processor speed and also select a desired profile:
+
+[[https://github.com/casainho/GPD_P2_Max-Linux_tweaks/raw/master/cpu_power_manager.png]]
+
+= Check the temperature =
+
+Install ''psensor'' and you will have a widjet on Linux Ubuntu top bar that show the various temperatures as also can plot a graph
+ sudo apt-get install psensor
+
+[[https://github.com/casainho/GPD_P2_Max-Linux_tweaks/raw/master/psensor.png]]
+
 = Left Super key as Alt key  =
 
 Install 
@@ -73,6 +81,8 @@ Install
 Run ''gnome-tweaks'', on ''Keyboard and Mouse'', click on Additional Layout Options:
 * Alt/Win key behavior: Left Alt is swapped with Left Win
 * Caps lock behavior: Makes caps lock as an additional Super (this way you can use Caps lock as a Super key)
+
+[[https://github.com/casainho/GPD_P2_Max-Linux_tweaks/raw/master/tweaks.png]]
 
 = Optimize screen size =
 
