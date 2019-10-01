@@ -11,18 +11,38 @@ Copy the script file ''[https://github.com/casainho/GPD_P2_Max-Linux_tweaks ec_c
 Run the script to see it working (the fan should start running slower)
  sudo cp ec_control.pl gpd_p2_max
 
-Configure Crontab to call ''ec_control.pl'' every 10 seconds
-* Edit crontab config file
- sudo EDITOR=gedit crontab -e
-* Write at the end of the config file:<br>
- * * * * * ( /ec_control.pl gpd_p2_max )
- * * * * * ( sleep 10 ; /ec_control.pl gpd_p2_max )
- * * * * * ( sleep 20 ; /ec_control.pl gpd_p2_max )
- * * * * * ( sleep 30 ; /ec_control.pl gpd_p2_max )
- * * * * * ( sleep 40 ; /ec_control.pl gpd_p2_max )
- * * * * * ( sleep 50 ; /ec_control.pl gpd_p2_max )
-* Check crontab to see if the previous lines were saved
- sudo crontab -l
+Create the a fan service
+
+ sudo gedit /etc/systemd/system/fand.service
+
+Copy the following to ''fand.service'' file
+
+ [Unit]
+ Description=fand
+ 
+ [Service]
+ Type=oneshot
+ ExecStart=/ec_control.pl gpd_p2_max
+ 
+ [Install]
+ WantedBy=multi-user.target
+ 
+Create a timer to call fand service every 10 seconds
+
+ sudo gedit /etc/systemd/system/fand.timer
+
+Copy the following to ''fand.timer'' file
+ [Unit]
+ Description=Run fand
+
+ [Timer]
+ OnUnitActiveSec=10s
+
+ [Install]
+ WantedBy=timers.target
+
+Enable + Start the Timer
+ sudo systemctl enable --now fand.timer
 
 == Check the temperature ==
 
