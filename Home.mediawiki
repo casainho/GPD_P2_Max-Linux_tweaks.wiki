@@ -37,7 +37,9 @@ The ''ec_control.pl''script is heavily based on this script (many thanks to this
 = Advanced power management =
 
 Install ''tlp''
- sudo apt-get install tlp tlpui
+ sudo apt-get install tlp
+
+Install ''tlpui'' from here: https://github.com/d4nj1/TLPUI
 
 Now use tlpui to configure the power management settings.
 
